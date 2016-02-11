@@ -41,4 +41,6 @@
 [US 05.05.01: View Bids on Own Item](https://github.com/CMPUT301W16T02/Team-2/wiki/US050501)  
 
 [US 05.06.01: Accept Bid on Own Item](https://github.com/CMPUT301W16T02/Team-2/wiki/US050601)  
+
+[US 05.07.01: Decline Bid on Own Item](https://github.com/CMPUT301W16T02/Team-2/wiki/US050701)  
   
