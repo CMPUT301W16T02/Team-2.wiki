@@ -16,7 +16,8 @@
 
 #User Profile
 
-[US 03.01.01: Username and Contact Information](https://github.com/CMPUT301W16T02/Team-2/wiki/US030101)
+[US 03.01.01: Username and Contact Information](https://github.com/CMPUT301W16T02/Team-2/wiki/US030101)  
+[US 03.02.01: Edit User Contact Information] (https://github.com/CMPUT301W16T02/Team-2/wiki/US030201)  
 
 #Searching
 
