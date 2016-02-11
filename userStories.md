@@ -32,7 +32,7 @@
   
 [US 05.01.01: Make a Bid](https://github.com/CMPUT301W16T02/Team-2/wiki/US050101)  
   
-[US 05.02.01: View Pending Bids on Others' Items](https://github.com/CMPUT301W16T02/Team-2/wiki/US050201)  
+[US 05.02.01: View Bids on Others' Items](https://github.com/CMPUT301W16T02/Team-2/wiki/US050201)  
   
 [US 05.03.01: Bid Notification](https://github.com/CMPUT301W16T02/Team-2/wiki/US050301)  
   
