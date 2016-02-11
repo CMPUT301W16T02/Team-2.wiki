@@ -22,7 +22,21 @@
   
 [US 03.03.01: View Item Owner Contact Information] (https://github.com/CMPUT301W16T02/Team-2/wiki/US030301)  
   
-
-#Searching
-
-#Bidding
+#Searching  
+  
+[US 04.01.01: Keyword Search for Not Borrowed Items] (https://github.com/CMPUT301W16T02/Team-2/wiki/US040101)  
+  
+[US 04.02.01: View All Not Borrowed Items](https://github.com/CMPUT301W16T02/Team-2/wiki/US040201)  
+  
+#Bidding  
+  
+[US 05.01.01: Make a Bid](https://github.com/CMPUT301W16T02/Team-2/wiki/US050101)  
+  
+[US 05.02.01: View Pending Bids on Others' Items](https://github.com/CMPUT301W16T02/Team-2/wiki/US050201)  
+  
+[US 05.03.01: Bid Notification](https://github.com/CMPUT301W16T02/Team-2/wiki/US050301)  
+  
+[US 05.04.01: View Bids on All Own Items](https://github.com/CMPUT301W16T02/Team-2/wiki/US050401)  
+  
+[US 05.05.01: View Bids on Own Item](https://github.com/CMPUT301W16T02/Team-2/wiki/US050501)  
+  
