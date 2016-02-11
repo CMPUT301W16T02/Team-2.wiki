@@ -48,6 +48,8 @@
 
 [US 06.01.01: View Borrowing Items](https://github.com/CMPUT301W16T02/Team-2/wiki/US060101)  
 
+[US 06.02.01: View Borrowing Items](https://github.com/CMPUT301W16T02/Team-2/wiki/US060201)  
+
 #Returning
 
 #Offline behavior
