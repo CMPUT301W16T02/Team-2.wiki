@@ -44,3 +44,8 @@
 
 [US 05.07.01: Decline Bid on Own Item](https://github.com/CMPUT301W16T02/Team-2/wiki/US050701)  
   
+#Borrowing
+
+#Returning
+
+#Offline behavior
