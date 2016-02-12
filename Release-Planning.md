@@ -2,9 +2,9 @@
 
 In part 3, the major data classes should be designed and implemented. A UML diagram will also be created. UI classes should be deferred until  part 4. The basic structure of the application should be done.   
 
-Part 4 should be focused on the UI and basic application functionality.  
+Part 4 should be focused on the UI and basic application functionality. Single user use cases are covered for this part.   
 
-Part 5 should be focused on networking, integration,and debugging. Most(if not all) of the networking parts should be deferred until this part.  
+Part 5 should be focused on networking, integration,and debugging. Most(if not all) of the networking parts should be deferred until this part. Use cases that require networking and multiple users are covered here.  
 
 **Planned for Part 4:**  
 
