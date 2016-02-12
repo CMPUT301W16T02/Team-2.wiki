@@ -11,7 +11,9 @@ Terms:
 **Borrowed**: status of item. Item is currently being borrowed. Further Bids are not allowed.  
 **Returned**: borrowed item is now available for bidding.  
 **Profile**: page showing the username and contact information of a user.  
-**Bid**: offer for an item, in dollars per hour.  
+**Bid**: offer for an item,shown in dollars per hour.  
 **View**: show item information.  
+**Quality**: a characteristic or feature that someone or something has. From [Merriam Webster Dictionary](http://www.merriam-webster.com/dictionary/quality).  
+**Quantity**: the number of instances for a particular item.
 
 
