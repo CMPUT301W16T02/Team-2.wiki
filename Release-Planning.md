@@ -23,6 +23,10 @@ Part 5 should be focused on networking, integration,and debugging. Most(if not a
 
 
 **Planned for Part 5:**  
+
+04.01.01: As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.  
+04.02.01: As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.  
+
 05.01.01: As a borrower, I want to bid for an available thing, with a monetary rate (in dollars per hour).  
 05.02.01: As a borrower, I want to view a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.  
 05.03.01: As an owner, I want to be notified of a bid.  
@@ -30,7 +34,9 @@ Part 5 should be focused on networking, integration,and debugging. Most(if not a
 05.05.01: As an owner, I want to view the bids on one of my things.  
 05.06.01: As an owner, I want to accept a bid on one of my things, setting its status to borrowed. (Any other bids are declined.)  
 05.07.01: As an owner, I want to decline a bid on one of my things.  
-04.01.01: As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.  
-04.02.01: As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.  
+
+06.01.01: As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.  
+06.02.01: As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.  
+
 07.01.01: As an owner, I want to set a borrowed thing to be available when it is returned.  
 08.01.01: As an owner, I want to define new things while offline, and push the additions once I get connectivity.
