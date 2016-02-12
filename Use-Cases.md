@@ -55,3 +55,5 @@
 [US 07.01.01: View Borrowing Items](https://github.com/CMPUT301W16T02/Team-2/wiki/US070101)  
 
 #Offline behavior
+
+[US 08.01.01: View Borrowing Items](https://github.com/CMPUT301W16T02/Team-2/wiki/US080101)
