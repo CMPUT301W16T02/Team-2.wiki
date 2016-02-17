@@ -7,6 +7,8 @@
 [Release Planning](https://github.com/CMPUT301W16T02/Team-2/wiki/Release-Planning)
    
 [Glossary and Information Sources](https://github.com/CMPUT301W16T02/Team-2/wiki/Glossary-And-Info)
+
+[Addressing Feedback](https://github.com/CMPUT301W16T02/Team-2/wiki/Addressing-Feedback)
   
 [License](https://github.com/CMPUT301W16T02/Team-2/wiki/License) 
 
