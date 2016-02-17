@@ -3,7 +3,7 @@
 [Release Planning](https://github.com/CMPUT301W16T02/Team-2/wiki/Release-Planning)   
 [Glossary and Information Sources](https://github.com/CMPUT301W16T02/Team-2/wiki/Glossary-And-Info)  
 [License](https://github.com/CMPUT301W16T02/Team-2/wiki/License)
-[Object-Oriented Analysis and Design](https://github.com/CMPUT301W16T02/Team-2/wiki/Object-Oriented-Analysis-and-Design)
+
  
 
 
