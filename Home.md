@@ -1,3 +1,6 @@
+**Welcome to Team-2 Project Wiki**
+
+
 [Use Cases](https://github.com/CMPUT301W16T02/Team-2/wiki/Use-Cases)
    
 [UI Mockup and Storyboard](https://github.com/CMPUT301W16T02/Team-2/wiki/UI-Mockup-and-Storyboard)
