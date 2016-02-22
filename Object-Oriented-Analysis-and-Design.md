@@ -1,1 +1,1 @@
-UML: Team-2/Project.3.UML.png 
+UML: https://github.com/CMPUT301W16T02/Team-2/blob/master/Project.3.UML.png
