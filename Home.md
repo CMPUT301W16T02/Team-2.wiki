@@ -11,6 +11,8 @@
    
 [Glossary and Information Sources](https://github.com/CMPUT301W16T02/Team-2/wiki/Glossary-And-Info)
 
+[Meeting Minutes](https://github.com/CMPUT301W16T02/Team-2/wiki/meeting-minutes)
+
 [Addressing Feedback](https://github.com/CMPUT301W16T02/Team-2/wiki/Addressing-Feedback)
   
 [License](https://github.com/CMPUT301W16T02/Team-2/wiki/License) 
