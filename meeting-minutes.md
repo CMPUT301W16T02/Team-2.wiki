@@ -10,7 +10,6 @@ Blockers:
 
 Arshad:       
 Did:        
-
 -	Started the wiki page to do project two       
 -	Talked about urgency and how we need to get it done by Friday at 4        
 -	Talking about dividing the work amongst the group members       
@@ -30,7 +29,8 @@ Did:
 Todo:       
 -	Work on project       
 Blockers:       
--	Exam Thursday        
+-	Exam Thursday            
+
 Phil:       
 Did:        
 -	Project planning        
