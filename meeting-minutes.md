@@ -46,4 +46,53 @@ Todo:
 -	Work on project        
 Blockers:       
 -	N/A (homeworks)      
+
+____________________________________________________________________________________________________________________
+[March 8, 2016]
+Todo: Work on project Thursday. Must finish by Saturday night.
+
+Arshad:
+Did: 
+- Started project part 4
+
+Todo:
+- account based content using elastic search
+- Sign in
+- Create profile
+
+Hanson:
+Did:
+- Start project part 4
+
+Todo:
+- account based content using elastic search
+- View profile 
+- Edit profile
+
+
+Philip:
+Did:
+- Start project part 4
+
+Todo:
+- Bid class and methods 
+
+Chris:
+Did:
+- Start project part 4
+
+Todo:
+- Everything Item
+
+Hasan 
+Did: 
+- Start project part 4
+
+Todo:
+- All left overs
+
+*** Meet CSC 3-50. 5pm to 8pm ***
+
+
+
   
