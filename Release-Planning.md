@@ -42,7 +42,7 @@ Part 5 should be focused on networking, integration,and debugging. Most (if not 
 08.01.01: As an owner, I want to define new things while offline, and push the additions once I get connectivity.  
 
 
-### Additional requirements  
+### Additional requirements:   
 (to be accomplished in project 5)
  
 **Photographs**  
@@ -56,4 +56,4 @@ Part 5 should be focused on networking, integration,and debugging. Most (if not 
 10.02.01: As a borrower, I want to view the geo-location of where to receive a thing I will be borrowing.  
 
 **"Wow"**  
-Non-trivial requirement(s) on approval from your TA.  
+Non-trivial requirement(s) on approval from the TA.  
