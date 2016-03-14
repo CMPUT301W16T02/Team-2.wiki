@@ -1,4 +1,4 @@
-**General:**
+### General:  
 
 In part 3, the major data classes should be designed and implemented. A UML diagram will also be created. UI classes should be deferred until  part 4. The basic structure of the application should be done.   
 
@@ -6,7 +6,7 @@ Part 4 should be focused on the UI and basic application functionality. Single u
 
 Part 5 should be focused on networking, integration,and debugging. Most(if not all) of the networking parts should be deferred until this part. Use cases that require networking and multiple users are covered here.  
 
-**Planned for Part 4:**  
+### Planned for Part 4:  
 
 01.01.01: As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.  
 01.02.01: As an owner, I want to view a list of all my things, and their descriptions and statuses.  
@@ -22,7 +22,7 @@ Part 5 should be focused on networking, integration,and debugging. Most(if not a
 
 
 
-**Planned for Part 5:**  
+### Planned for Part 5:  
 
 04.01.01: As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.  
 04.02.01: As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.  
