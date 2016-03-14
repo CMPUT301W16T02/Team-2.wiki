@@ -1,10 +1,11 @@
 ### General:  
 
-In part 3, the major data classes should be designed and implemented. A UML diagram will also be created. UI classes should be deferred until  part 4. The basic structure of the application should be done.   
+In part 3, the major data classes should be designed and implemented. A UML diagram will also be created. UI classes should be deferred until part 4. The basic structure of the application should be done.   
 
 Part 4 should be focused on the UI and basic application functionality. Single user use cases are covered for this part.   
 
-Part 5 should be focused on networking, integration,and debugging. Most(if not all) of the networking parts should be deferred until this part. Use cases that require networking and multiple users are covered here.  
+Part 5 should be focused on networking, integration,and debugging. Most (if not all) of the networking parts should be deferred until this part. Use cases that require networking and multiple users are covered here. As well as the additional requirements.  
+
 
 ### Planned for Part 4:  
 
@@ -18,8 +19,7 @@ Part 5 should be focused on networking, integration,and debugging. Most(if not a
 
 03.01.01: As a user, I want a profile with a unique username and my contact information.  
 03.02.01: As a user, I want to edit the contact information in my profile.  
-03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.  
-
+03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.    
 
 
 ### Planned for Part 5:  
@@ -46,14 +46,14 @@ Part 5 should be focused on networking, integration,and debugging. Most(if not a
 (to be accomplished in project 5)
  
 **Photographs**  
-US 09.01.01: As an owner, I want to optionally attach a photograph to a thing of mine.  
-US 09.02.01: As an owner, I want to delete any attached photograph for a thing of mine.  
-US 09.03.01: As an owner or borrower, I want to view any attached photograph for a thing.  
-US 09.04.01: As a sys admin, I want each photograph to be under 65536 bytes in size.  
+09.01.01: As an owner, I want to optionally attach a photograph to a thing of mine.  
+09.02.01: As an owner, I want to delete any attached photograph for a thing of mine.  
+09.03.01: As an owner or borrower, I want to view any attached photograph for a thing.  
+09.04.01: As a system admin, I want each photograph to be under 65536 bytes in size.  
 
 **Location**  
-US 10.01.01: As an owner, I want to specify a geo location on a map of where to receive a thing when I accept a bid on the thing.  
-US 10.02.01: As a borrower, I want to view the geo location of where to receive a thing I will be borrowing.  
+10.01.01: As an owner, I want to specify a geo-location on a map of where to receive a thing when I accept a bid on the thing.  
+10.02.01: As a borrower, I want to view the geo-location of where to receive a thing I will be borrowing.  
 
 **"Wow"**  
 Non-trivial requirement(s) on approval from your TA.  
