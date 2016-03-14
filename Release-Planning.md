@@ -54,5 +54,5 @@ US 09.04.01: As a sys admin, I want each photograph to be under 65536 bytes in s
 US 10.01.01: As an owner, I want to specify a geo location on a map of where to receive a thing when I accept a bid on the thing.  
 US 10.02.01: As a borrower, I want to view the geo location of where to receive a thing I will be borrowing.  
 
-# "Wow"  
+### "Wow"  
 Non-trivial requirement(s) on approval from your TA.  
