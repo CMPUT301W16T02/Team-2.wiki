@@ -42,7 +42,8 @@ Part 5 should be focused on networking, integration,and debugging. Most(if not a
 08.01.01: As an owner, I want to define new things while offline, and push the additions once I get connectivity.  
 
 
-### Additional requirements 
+### Additional requirements  
+(to be accomplished in project 5)
  
 **Photographs**  
 US 09.01.01: As an owner, I want to optionally attach a photograph to a thing of mine.  
