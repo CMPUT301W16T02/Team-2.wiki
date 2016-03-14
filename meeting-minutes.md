@@ -1,10 +1,10 @@
 [Feb 9, 2015]
 
 Todo:       
--	Project planning       
--	Work on project for Friday          
+-	Project planning         
+-	Work on project for Friday            
 Blockers:       
--	Midterm this week    
+-	Midterm this week      
 
 
 
@@ -16,7 +16,7 @@ Did:
 
 Hasan:      
 Did:       
--	Looked at what has to be done for project      
+-	Looked at what has to be done for project        
 Todo:       
 -	Project planning         
 -	Delegation         
