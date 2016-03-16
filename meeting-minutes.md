@@ -94,12 +94,16 @@ Todo:
 *** Meet CSC 3-50. 5pm to 8pm ***
 
 [March 15th, 2016]
-Todo:Refactor project 4, plan project part 5  
-plan to meet this weekend  
+Todo:
+-Refactor project 4, plan project part 5  
+-plan to meet this weekend  
 
 Philip:  
 Todo:  
+-plan picture stuff  
 Blockers:  
+-not many
+-free only 17th, 18th until 16:00   
 
 Hanson:  
 Todo:  
@@ -109,11 +113,17 @@ Blockers:
 
 Chris:  
 Todo:  
-Blockers:  
+-refactor  
+Blockers: 
+-not free this weekend  
+-project due this friday 
 
 Hasan:  
 Todo:  
+- plan for extra feature
 Blockers: 
+- lab exam next week
+- assignment next week
 
 Arshad:  
 Todo:  
