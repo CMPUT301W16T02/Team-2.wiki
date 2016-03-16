@@ -95,10 +95,33 @@ Todo:
 
 [March 15th, 2016]
 Todo:Refactor project 4, plan project part 5  
+plan to meet this weekend  
 
-Philip:
-Todo:
-Blockers:
+Philip:  
+Todo:  
+Blockers:  
+
+Hanson:  
+Todo:  
+-work on consistent action bar and aesthetics
+Blockers:  
+-midterm on the 24th
+
+Chris:  
+Todo:  
+Blockers:  
+
+Hasan:  
+Todo:  
+Blockers: 
+
+Arshad:  
+Todo:  
+- plan elastic search 
+Blockers:  
+- stuff to catch up on due to project part 4
+
+
 
 
 
