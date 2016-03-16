@@ -93,6 +93,13 @@ Todo:
 
 *** Meet CSC 3-50. 5pm to 8pm ***
 
+[March 15th, 2016]
+Todo:Refactor project 4, plan project part 5  
+
+Philip:
+Todo:
+Blockers:
+
 
 
   
