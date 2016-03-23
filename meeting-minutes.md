@@ -93,8 +93,8 @@ Todo:
 
 *** Meet CSC 3-50. 5pm to 8pm ***
 
-[March 15th, 2016]
-Todo:
+[March 15th, 2016]  
+Todo:  
 -Refactor project 4, plan project part 5  
 -plan to meet this weekend  
 
@@ -130,6 +130,42 @@ Todo:
 - plan elastic search 
 Blockers:  
 - stuff to catch up on due to project part 4
+
+[March 22nd, 2016]  
+-Meet on thursday @ 2  
+-Meet on Sunday(tentative)  
+
+Hanson  
+Todo:  
+-work on project 5  
+Blockers:  
+-midterm thursday 24th  
+
+Hasan   
+Todo:  
+-work on project 5  
+Blockers:
+-assignments  
+
+Philip  
+Todo:  
+-work on project 5 (specifically photo and camera stuff)  
+Blockers:  
+-lots of projects  
+
+Chris  
+Todo:  
+-refactor  
+-work on project 5  
+Blockers:  
+-assignments  
+
+Arshad  
+Todo:  
+-work on project 5 (specifically elastic search)  
+Blockers:  
+-Huge assignment due on April 1st  
+-Travelling  
 
 
 
