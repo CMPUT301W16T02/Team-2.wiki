@@ -12,7 +12,6 @@
 
  
 ## Project Part 4
-- about half the requirements implemented.  
 - need elastic search for part 5.  
 
 - Test Cases:  
