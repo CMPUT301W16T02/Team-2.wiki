@@ -12,10 +12,18 @@
 
  
 ## Project Part 4
-- about half the requirements implemented.
-- need elastic search for part 5
+- about half the requirements implemented.  
+- need elastic search for part 5.  
 
->DONE:  
+- Test Cases:  
+ > Unit tests from the project wiki are not in the project.  
+ > Missing unit tests for the new use cases.  
+
+- Release Planning:  
+ > Very tight for time and need to work hard to finish everything in the remaining time.  
+
+
+- DONE:  
 
 US 01.01.01, As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.  
 US 01.02.01, As an owner, I want to view a list of all my things, and their descriptions and statuses.  
@@ -36,7 +44,7 @@ US 05.02.01, As a borrower, I want to view a list of things I have bidded on tha
 US 05.04.01, As an owner, I want to view a list of my things with bids.  
 
 
->TO DO:  
+- TO DO:  
 
 Searching  
 US 04.01.01, As a borrower, I want to specify a set of keywords, and search for all things not currently borrowed whose description contains all the keywords.  
@@ -69,16 +77,9 @@ US 10.01.01 (added 2016-02-29), As an owner, I want to specify a geo location on
 US 10.02.01 (added 2016-02-29), As a borrower, I want to view the geo location of where to receive a thing I will be borrowing.  
 
 "Wow"  
-Non-trivial requirement(s) on approval from your TA (added 2016-03-11).  
+Non-trivial requirement(s) on approval from your TA (added 2016-03-11).    
 
 
-- Test Cases:  
- > Unit tests from the project wiki are not in the project.  
- > Missing unit tests for the new use cases.  
-
-
-- Release Planning:  
- >Very tight for time and need to work hard to finish everything in the remaining time.  
 
 
 
