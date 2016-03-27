@@ -15,11 +15,11 @@
 - need elastic search for part 5.  
 
 - Test Cases:  
- > Unit tests from the project wiki are not in the project.  
- > Missing unit tests for the new use cases.  
+> Unit tests from the project wiki are not in the project.  
+> Missing unit tests for the new use cases.  
 
 - Release Planning:  
- > Very tight for time and need to work hard to finish everything in the remaining time.  
+> Very tight for time and need to work hard to finish everything in the remaining time.  
 
 
 - DONE:  
