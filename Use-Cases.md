@@ -64,7 +64,7 @@
 
 [US 09.02.01: Delete attached photograph](https://github.com/CMPUT301W16T02/Team-2/wiki/US090201) 
 
-[US 09.03.01: View any attached photograph](https://github.com/CMPUT301W16T02/Team-2/wiki/US090301)
+[US 09.03.01: View attached photograph](https://github.com/CMPUT301W16T02/Team-2/wiki/US090301)
 
 [US 09.04.01: Photograph to be under 65536 bytes](https://github.com/CMPUT301W16T02/Team-2/wiki/US090401)
 
@@ -72,7 +72,7 @@
 
 [US 10.01.01: Specify a geo location](https://github.com/CMPUT301W16T02/Team-2/wiki/US100101)
 
-[US 10.02.01: View the geo location](https://github.com/CMPUT301W16T02/Team-2/wiki/US100201) 
+[US 10.02.01: View a geo location](https://github.com/CMPUT301W16T02/Team-2/wiki/US100201) 
 
 #"Wow"
 
