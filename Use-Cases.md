@@ -76,4 +76,4 @@
 
 #"Wow"
 
-[Non-trivial requirement](https://github.com/CMPUT301W16T02/Team-2/wiki/US100201)
+[Non-trivial requirement](https://github.com/CMPUT301W16T02/Team-2/wiki/USWOW)
