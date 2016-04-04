@@ -59,4 +59,6 @@ Part 5 should be focused on networking, integration,and debugging. Most (if not 
 Non-trivial requirement(s) on approval from the TA. Got Approved on 'US 11.01.01: Rate Owner'
 
 ### Planned for Part 6:  
+-Fixing bugs and finding faults in the source code   
+-Refactor
  
