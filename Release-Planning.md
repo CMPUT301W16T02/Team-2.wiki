@@ -59,7 +59,7 @@ Part 5 should be focused on networking, integration,and debugging. Most (if not 
 Non-trivial requirement(s) on approval from the TA. Got Approved on 'US 11.01.01: Rate Owner'
 
 ### Planned for Part 6:  
-Implement the use cases:  
+Implement the use cases for:  
 - US 05.03.01, As an owner, I want to be notified of a bid.  
 - US 08.01.01, As an owner, I want to define new things while offline, and push the additions once I get connectivity.  
 
