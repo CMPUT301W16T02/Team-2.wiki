@@ -18,9 +18,9 @@
 -3.1: Application notifies the owner that a connection could not be established        
 -3.2: Application continues to step 5    
 
-    public test extends ActivityInstrumentationTestCase7 {
+    public testRatingOwner extends ActivityInstrumentationTestCase7 {
 
-        public void Test(){
+        public void TestRatingOwner(){
             
         }
 
