@@ -76,4 +76,4 @@
 
 #"Wow"
 
-[Non-trivial requirement](https://github.com/CMPUT301W16T02/Team-2/wiki/USWOW)
+[US 11.01.01: Rating Owner](https://github.com/CMPUT301W16T02/Team-2/wiki/USWOW)
