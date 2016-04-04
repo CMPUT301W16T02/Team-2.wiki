@@ -59,6 +59,11 @@ Part 5 should be focused on networking, integration,and debugging. Most (if not 
 Non-trivial requirement(s) on approval from the TA. Got Approved on 'US 11.01.01: Rate Owner'
 
 ### Planned for Part 6:  
--Fixing bugs and finding faults in the source code   
--Refactor
+-Fixing bugs and finding faults in the source code such as:   
+-ListViews don't always update when a new item is added to the list   
+-Android emulator sometimes freezes when leaving the app   
+
+-Refactor the newer classes   
+-Redesign the layout and flow of the app  
+-Implement true notifications(the sound and vibration kind)   
  
