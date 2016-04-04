@@ -56,4 +56,7 @@ Part 5 should be focused on networking, integration,and debugging. Most (if not 
 10.02.01: As a borrower, I want to view the geo-location of where to receive a thing I will be borrowing.  
 
 **"Wow"**  
-Non-trivial requirement(s) on approval from the TA.  
+Non-trivial requirement(s) on approval from the TA. Got Approved on 'US 11.01.01: Rate Owner'
+
+### Planned for Part 6:  
+ 
