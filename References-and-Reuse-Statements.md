@@ -7,3 +7,5 @@ References
 [2016-04-03][http://code.tutsplus.com/tutorials/getting-started-with-google-maps-for-android-basics--cms-24635](http://code.tutsplus.com/tutorials/getting-started-with-google-maps-for-android-basics--cms-24635)   
 [2016-04-03][http://www.askingbox.com/tip/android-programming-yes-no-dialog-box](http://www.askingbox.com/tip/android-programming-yes-no-dialog-box)   
 [2016-04-04][http://stackoverflow.com/questions/9343241/passing-data-between-a-fragment-and-its-container-activity](http://stackoverflow.com/questions/9343241/passing-data-between-a-fragment-and-its-container-activity)    
+[2016-04-04][https://www.youtube.com/watch?v=nI0jFslCtOU#t=106.521187]
+[2016-04-04][https://github.com/alisajedi/lonelyTwitter/tree/escamera2/app/src/main/java/ca/ualberta/cs/lonelytwitter]
